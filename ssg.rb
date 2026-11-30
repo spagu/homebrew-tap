@@ -7,28 +7,28 @@
 class Ssg < Formula
   desc "Fast static site generator written in Go"
   homepage "https://github.com/spagu/ssg"
-  version "1.9.18"
+  version "1.9.19"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/spagu/ssg/releases/download/v1.9.18/ssg-darwin-arm64.tar.gz"
-      sha256 "6b823cfbd849e3813fb67675dbd2b6188b83242811c72623b054151c98db031d"
+      url "https://github.com/spagu/ssg/releases/download/v1.9.19/ssg-darwin-arm64.tar.gz"
+      sha256 "dcb150541a8691719d61f9f0743eb7f3142b7f5e47c97594c408f6829926a199"
     end
     on_intel do
-      url "https://github.com/spagu/ssg/releases/download/v1.9.18/ssg-darwin-amd64.tar.gz"
-      sha256 "8cad7212d094699275ed5e4e9ef5d38f5419958177edce77fb2a97ebc19a15a1"
+      url "https://github.com/spagu/ssg/releases/download/v1.9.19/ssg-darwin-amd64.tar.gz"
+      sha256 "f180c37612e42d3de30f36cc87248e04f7bdcd53abcc10f5e46b158aa8317dc6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/spagu/ssg/releases/download/v1.9.18/ssg-linux-arm64.tar.gz"
-      sha256 "01f5168e83dfe89ae23a124eb44b6282773d9d54f70c68bcc50c9a84c12faeb1"
+      url "https://github.com/spagu/ssg/releases/download/v1.9.19/ssg-linux-arm64.tar.gz"
+      sha256 "350887b508d06ee9dfa07ecb5bf9f2d6d32c92ab1ff5179d5600e2ad384b4cd3"
     end
     on_intel do
-      url "https://github.com/spagu/ssg/releases/download/v1.9.18/ssg-linux-amd64.tar.gz"
-      sha256 "faf402fff56577fbf0485c639bc904766f8ee1ab8e9b695d6de2ca1864bdb992"
+      url "https://github.com/spagu/ssg/releases/download/v1.9.19/ssg-linux-amd64.tar.gz"
+      sha256 "22c10ec2ba2e09cf57d6517cf24d1c1816a05e5ecfb9050b971b7f3953e44ef2"
     end
   end
 
